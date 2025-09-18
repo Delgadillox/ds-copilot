@@ -10,7 +10,9 @@ Minimal TypeScript data structures and helpers you can actually use in real code
 npm i @delgadillox/ds-lib
 ```
 
-Quick usage
+## Quick usage
+
+```bash
 import {
 LinkedList, DoublyLinkedList, Stack, Queue,
 reverseLinkedList, hasCycle,
@@ -18,20 +20,29 @@ buildLinkedListFromArray, buildQueueFromArray
 } from '@delgadillox/ds-lib';
 
 // Doubly Linked List
+
 const dl = new DoublyLinkedList<number>();
+
 dl.addFirst(2); dl.addLast(3); // [2, 3]
+
 dl.removeFirst(); // 2
 
 // Singly Linked List + algorithms
+
 const ll = buildLinkedListFromArray([1,2,3]); // 1 -> 2 -> 3
+
 reverseLinkedList(ll); // 3 -> 2 -> 1
+
 hasCycle(ll); // false
 
 // Stack / Queue
-const s = new Stack<number>(); s.push(10); s.push(20); s.pop(); // 20
-const q = buildQueueFromArray(['a','b']); q.dequeue(); // 'a'
 
-Big-O (core ops)
+const s = new Stack<number>(); s.push(10); s.push(20); s.pop(); // 20
+
+const q = buildQueueFromArray(['a','b']); q.dequeue(); // 'a'
+```
+
+## Big-O (core ops)
 
 | Structure           | Method                | BIG O    |
 | ------------------- | --------------------- | -------- |
@@ -44,7 +55,7 @@ Big-O (core ops)
 
 Notes: singly removeLast is O(n) by design. Use DoublyLinkedList for O(1) head/tail removals.
 
-Exports
+## Exports
 
 LinkedList<T> (singly), DoublyLinkedList<T>
 
@@ -54,11 +65,11 @@ Algorithms: reverseLinkedList, reverseDoublyLinkedList, hasCycle, findCycleStart
 
 Builders: buildLinkedListFromArray, buildDoublyLinkedListFromArray, buildStackFromArray, buildQueueFromArray
 
-Roadmap
+## Roadmap
 
 More data structures & algorithms are planned:
 Binary Search, Binary Tree/BST, Graphs, Sorting (merge/quick), BFS/DFS, shortest paths, and more list utilities.
 
-Docs
+## Docs
 
 Generated API docs (TypeDoc) live under packages/ds-lib/docs/ in this repo.
