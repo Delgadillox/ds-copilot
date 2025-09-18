@@ -1,0 +1,22 @@
+{
+  "name": "@delgadillox/ds-copilot",
+  "version": "0.0.1",
+  "description": "CLI to recommend DS via SK agent and show examples using @delgadillox/ds-lib",
+  "type": "module",
+  "bin": {
+    "ds-copilot": "dist/index.mjs"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@delgadillox/ds-lib": "file:../ds-lib",
+    "commander": "^12.1.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
