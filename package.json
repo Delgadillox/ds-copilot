@@ -7,11 +7,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/delgadillox/ds-copilot.git"
+    "url": "git+https://github.com/Delgadillox/ds-copilot.git"
   },
-  "homepage": "https://github.com/delgadillox/ds-copilot#readme",
+  "homepage": "https://github.com/Delgadillox/ds-copilot#readme",
   "bugs": {
-    "url": "https://github.com/delgadillox/ds-copilot/issues"
+    "url": "https://github.com/Delgadillox/ds-copilot/issues"
   },
   "scripts": {
     "build": "npm run -ws build",
