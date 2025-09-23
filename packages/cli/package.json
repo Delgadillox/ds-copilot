@@ -3,7 +3,15 @@
   "publishConfig": {
     "access": "public"
   },
-  "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Delgadillox/ds-copilot.git"
+  },
+  "homepage": "https://github.com/Delgadillox/ds-copilot#readme",
+  "bugs": {
+    "url": "https://github.com/Delgadillox/ds-copilot/issues"
+  },
+  "version": "0.0.2",
   "description": "CLI to recommend DS via SK agent and show examples using @delgadillox/ds-lib",
   "type": "module",
   "bin": {

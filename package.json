@@ -5,14 +5,6 @@
   "workspaces": [
     "packages/*"
   ],
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Delgadillox/ds-copilot.git"
-  },
-  "homepage": "https://github.com/Delgadillox/ds-copilot#readme",
-  "bugs": {
-    "url": "https://github.com/Delgadillox/ds-copilot/issues"
-  },
   "scripts": {
     "build": "npm run -ws build",
     "docs": "npm -w @delgadillox/ds-lib run docs",
