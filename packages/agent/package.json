@@ -1,0 +1,25 @@
+{
+  "name": "@delgadillox/agent",
+  "version": "0.0.1",
+  "description": "Agent that recommends data structures and emits examples using @delgadillox/ds-lib",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean --tsconfig tsconfig.json",
+    "test": "jest"
+  },
+  "dependencies": {
+    "openai": "^4.77.0",
+    "zod": "^3.23.8"
+  }
+}

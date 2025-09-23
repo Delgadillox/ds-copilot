@@ -18,6 +18,7 @@
   ],
   "scripts": {
     "build": "tsup src/index.ts --dts --format cjs,esm --clean",
+    "@delgadillox/agent": "file:../agent",
     "docs": "typedoc",
     "test": "jest"
   },

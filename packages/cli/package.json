@@ -11,7 +11,8 @@
     "test": "jest"
   },
   "dependencies": {
-    "@delgadillox/ds-lib": "file:../ds-lib",
+    "@delgadillox/ds-lib": "0.0.1",
+    "@delgadillox/agent": "0.0.1",
     "commander": "^12.1.0"
   },
   "license": "MIT",
