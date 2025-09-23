@@ -1,0 +1,26 @@
+name: Docs
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/ds-lib/**'
+      - '.github/workflows/docs.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run -w @delgadillox/ds-lib docs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: packages/ds-lib/docs
+      - uses: actions/deploy-pages@v4

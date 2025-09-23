@@ -1,5 +1,8 @@
 {
   "name": "@delgadillox/ds-lib",
+  "publishConfig": {
+    "access": "public"
+  },
   "version": "0.0.1",
   "description": "Data structures in TypeScript (LinkedList, Trees, Graphs...).",
   "type": "module",
@@ -18,8 +21,8 @@
   ],
   "scripts": {
     "build": "tsup src/index.ts --dts --format cjs,esm --clean",
-    "@delgadillox/agent": "file:../agent",
     "docs": "typedoc",
+    "@delgadillox/agent": "file:../agent",
     "test": "jest"
   },
   "license": "MIT",

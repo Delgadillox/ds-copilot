@@ -1,5 +1,8 @@
 {
   "name": "@delgadillox/agent",
+  "publishConfig": {
+    "access": "public"
+  },
   "version": "0.0.1",
   "description": "Agent that recommends data structures and emits examples using @delgadillox/ds-lib",
   "type": "module",

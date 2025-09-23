@@ -1,10 +1,18 @@
 {
   "name": "ds-copilot-monorepo",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "workspaces": [
     "packages/*"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/delgadillox/ds-copilot.git"
+  },
+  "homepage": "https://github.com/delgadillox/ds-copilot#readme",
+  "bugs": {
+    "url": "https://github.com/delgadillox/ds-copilot/issues"
+  },
   "scripts": {
     "build": "npm run -ws build",
     "docs": "npm -w @delgadillox/ds-lib run docs",

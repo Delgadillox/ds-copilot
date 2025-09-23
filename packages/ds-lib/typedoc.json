@@ -1,12 +1,8 @@
 {
-  "entryPoints": ["src"],
-  "entryPointStrategy": "expand",
+  "entryPoints": ["src/index.ts"],
   "out": "docs",
-  "tsconfig": "tsconfig.json",
-  "hideGenerator": true,
   "excludePrivate": true,
-  "excludeInternal": true,
-  "categorizeByGroup": false,
-  "plugin": ["typedoc-plugin-markdown"],
-  "readme": "README.md"
+  "excludeProtected": true,
+  "hideGenerator": true,
+  "tsconfig": "tsconfig.json"
 }
